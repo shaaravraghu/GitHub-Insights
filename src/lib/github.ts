@@ -89,7 +89,7 @@ query($username: String!) {
         stargazerCount
         forkCount
         isFork
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
             node {
@@ -361,7 +361,7 @@ function calculateLanguageStats(repositories: RepositoryWithLanguages[], hiddenL
       percentage: totalSize > 0 ? (size / totalSize) * 100 : 0,
     }))
     .sort((a, b) => b.percentage - a.percentage)
-    .slice(0, 8);
+    .slice(0, 12);
 
   return languages;
 }
