@@ -716,7 +716,7 @@ function renderLanguagesCard(
         x="24" y="44" width="72" height="2" rx="1"
         fill="${theme.accent}" opacity="0.7"/>
 
-      <g transform="translate(24, 64)">
+      <g transform="translate(24, 59)">
         <defs>
           <clipPath id="${clipId}">
             <rect x="0" y="0" width="${barWidth}"
