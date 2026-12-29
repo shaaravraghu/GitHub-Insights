@@ -464,7 +464,7 @@ function renderStatsCard(
       <rect x="0" y="0" width="377" height="200" rx="14" fill="${
         theme.cardBackground
       }" stroke="${theme.border}" stroke-width="1"/>
-      <g transform="translate(24, 24)">${renderIcon(
+      <g transform="translate(24, 20)">${renderIcon(
         "activity",
         0,
         -1,
@@ -473,8 +473,8 @@ function renderStatsCard(
       )}<text x="28" y="14" font-size="16" font-weight="600" fill="${
     theme.title
   }" font-family="${FONT_FAMILY}" letter-spacing="0.3">GitHub Stats</text></g>
-      <rect class="mi-underline mi-underline-left" x="24" y="48" width="72" height="2" rx="1" fill="${theme.accent}" opacity="0.7"/>
-      <g transform="translate(24, 64)">${statsSvgParts.join("")}</g>
+      <rect class="mi-underline mi-underline-left" x="24" y="44" width="72" height="2" rx="1" fill="${theme.accent}" opacity="0.7"/>
+      <g transform="translate(24, 60)">${statsSvgParts.join("")}</g>
       <g transform="translate(290, 58)">
         <circle cx="36" cy="36" r="40" fill="${
           theme.background
@@ -525,8 +525,8 @@ function renderLanguagesCard(
     color: string;
   }[] = [];
 
-  // Display the top 15 languages.
-  const topLangs = languages.slice(0, 15);
+  // Display the top 12 languages.
+  const topLangs = languages.slice(0, 12);
 
   // Normalize the selected languages to 100%.
   const totalPercentage = topLangs.reduce(
@@ -666,7 +666,7 @@ function renderLanguagesCard(
     )
     .join("");
 
-  // Build the two-column legend for all 15 languages.
+  // Build the two-column legend for all 12 languages.
   let leftLangsSvg = "";
   let rightLangsSvg = "";
 
@@ -705,7 +705,7 @@ function renderLanguagesCard(
       <rect x="0" y="0" width="${cardWidth}" height="${cardHeight}" rx="14"
         fill="${theme.cardBackground}" stroke="${theme.border}" stroke-width="1"/>
 
-      <g transform="translate(24, 24)">
+      <g transform="translate(24, 20)">
         ${renderIcon("code", 0, -1, theme.accent, 18)}
         <text x="28" y="14" font-size="16" font-weight="600"
           fill="${theme.title}" font-family="${FONT_FAMILY}"
@@ -713,7 +713,7 @@ function renderLanguagesCard(
       </g>
 
       <rect class="mi-underline mi-underline-left"
-        x="24" y="48" width="72" height="2" rx="1"
+        x="24" y="44" width="72" height="2" rx="1"
         fill="${theme.accent}" opacity="0.7"/>
 
       <g transform="translate(24, 64)">
