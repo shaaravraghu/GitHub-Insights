@@ -673,7 +673,7 @@ function renderLanguagesCard(
   for (let i = 0; i < validLangs.length; i++) {
     const lang = validLangs[i];
     const colIndex = Math.floor(i / 2);
-    const y = colIndex * 27;
+    const y = colIndex * 19;
 
     const fullLangName = lang.name;
     const shortName = truncateText(lang.name, 14);
@@ -732,7 +732,7 @@ function renderLanguagesCard(
         </g>
       </g>
 
-      <g transform="translate(24, 92)">
+      <g transform="translate(24, 82)">
         ${leftLangsSvg}
         ${rightLangsSvg}
       </g>
